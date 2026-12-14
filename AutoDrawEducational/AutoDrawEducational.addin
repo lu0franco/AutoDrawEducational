@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- =========================================================================
+     MANIFIESTO .ADDIN PARA AUTODESK INVENTOR 2027
+     Copiado automaticamente a C:\ProgramData\Autodesk\Inventor Addins\
+     ========================================================================= -->
+<Addin Type="Standard">
+  <!-- PASO 1: El ClassId y ClientId deben coincidir EXACTAMENTE con el atributo
+       <Guid("A47F8E21-5B9C-4E1A-9D32-7C18B4F20E11")> de la clase StandardAddInServer.vb -->
+  <ClassId>{A47F8E21-5B9C-4E1A-9D32-7C18B4F20E11}</ClassId>
+  <ClientId>{A47F8E21-5B9C-4E1A-9D32-7C18B4F20E11}</ClientId>
+
+  <DisplayName>AutoDrawEducational (Educativo)</DisplayName>
+  <Description>Replica educativa de AutoDRAW en VB.NET y WinForms para Autodesk Inventor 2027.</Description>
+
+  <!-- Ruta a la DLL compilada (relativa a este archivo .addin) -->
+  <Assembly>AutoDrawEducational.dll</Assembly>
+
+  <!-- PASO 2: Carga automatica al iniciar Inventor -->
+  <LoadOnStartUp>1</LoadOnStartUp>
+  <UserUnloadable>1</UserUnloadable>
+  <Hidden>0</Hidden>
+
+  <!-- PASO 3: Version minima soportada.
+       28.. cubre Inventor 2025, 2026 y 2027 -->
+  <SupportedSoftwareVersionGreaterThan>28..</SupportedSoftwareVersionGreaterThan>
+  <DataVersion>1</DataVersion>
+  <UserInterfaceVersion>1</UserInterfaceVersion>
+
+  <!-- PASO 4: Aislamiento de dependencias (.NET AssemblyLoadContext en Inventor 2027). -->
+  <UseInventorAssemblyContext>1</UseInventorAssemblyContext>
+</Addin>
